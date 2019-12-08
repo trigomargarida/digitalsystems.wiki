@@ -1,4 +1,4 @@
-# Verilog
+
 ## Basys 3 Artix-7 FPGA Board
 [Reference Manual](https://reference.digilentinc.com/basys3/refmanual)
 ## Vivado HL
